@@ -1,0 +1,15 @@
+[build]
+  publish = "."
+
+# Redirect all traffic to HTTPS
+[[redirects]]
+  from = "http://*"
+  to = "https://:splat"
+  status = 301
+  force = true
+
+# Handle 404 errors by redirecting to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
